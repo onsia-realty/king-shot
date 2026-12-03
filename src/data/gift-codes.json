@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "codes": [
     {
       "code": "KS0909",
@@ -991,6 +991,12 @@
       "code": "GOBBLE",
       "rewards": "",
       "addedAt": "2026-11-27",
+      "note": "출처: 공식 위키 kingshotwiki.com/ko/giftcode"
+    },
+    {
+      "code": "HUGITOUT",
+      "rewards": "",
+      "addedAt": "2026-12-04",
       "note": "출처: 공식 위키 kingshotwiki.com/ko/giftcode"
     }
   ]
