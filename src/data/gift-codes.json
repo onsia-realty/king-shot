@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-11",
   "codes": [
     {
       "code": "KS0909",
@@ -997,6 +997,12 @@
       "code": "HUGITOUT",
       "rewards": "",
       "addedAt": "2026-12-04",
+      "note": "출처: 공식 위키 kingshotwiki.com/ko/giftcode"
+    },
+    {
+      "code": "OFFICIAL12STORE10",
+      "rewards": "",
+      "addedAt": "2026-12-11",
       "note": "출처: 공식 위키 kingshotwiki.com/ko/giftcode"
     }
   ]
