@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-18",
+  "lastChecked": "2026-12-19",
   "codes": [
     {
       "code": "KS0909",
@@ -1003,6 +1003,12 @@
       "code": "OFFICIAL12STORE10",
       "rewards": "",
       "addedAt": "2026-12-11",
+      "note": "출처: 공식 위키 kingshotwiki.com/ko/giftcode"
+    },
+    {
+      "code": "WEEWOO2GETHER",
+      "rewards": "",
+      "addedAt": "2026-12-19",
       "note": "출처: 공식 위키 kingshotwiki.com/ko/giftcode"
     }
   ]
